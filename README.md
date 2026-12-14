@@ -64,9 +64,8 @@ admin.site.register(CourseRegistration)
 
 
 ## OUTPUT
-<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/35186880-d366-409a-a52d-b2161fa0cb3f" />
-<img width="1912" height="862" alt="image" src="https://github.com/user-attachments/assets/49cc179a-0dbd-4c3a-b1d5-f7d64339ae4e" />
-<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/ea74fd33-996b-4e5d-a081-f38e287c7156" />
+<img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/5e18111f-39a5-42bc-991a-3940c217fdb8" />
+
 
 
 
