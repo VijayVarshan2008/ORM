@@ -1,5 +1,5 @@
 # Ex02 Django ORM Web Application
-## Date: 
+## Date: 14/12/2026
 
 ## AIM
 To develop a Django Application to store and retrieve data from a Course Registration database using Object Relational Mapping (ORM).
@@ -76,4 +76,4 @@ admin.site.register(CourseRegistration)
 
 
 ## RESULT
-Thus the program for creating vehicle service Database using ORM hss been executed successfully.
+Thus the program to store and retrieve data from a Course Registration database using Object Relational Mapping (ORM).
