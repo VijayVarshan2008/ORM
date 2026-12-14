@@ -2,7 +2,7 @@
 ## Date: 
 
 ## AIM
-To develop a Django Application to store and retrieve data from a Vehicle Service Database platform using Object Relational Mapping(ORM).
+To develop a Django Application to store and retrieve data from a Course Registration database using Object Relational Mapping (ORM).
 
 ## DESIGN STEPS
 
@@ -32,9 +32,41 @@ Execute Django admin using localhost and create details for 10 entries
 
 ## PROGRAM
 
+models.py
+```
+
+from django.db import models
+
+class CourseRegistration(models.Model):
+    registration_id = models.AutoField(primary_key=True)
+    student_name = models.CharField(max_length=100)
+    register_number = models.CharField(max_length=20)
+    email = models.EmailField()
+    course_name = models.CharField(max_length=100)
+    department = models.CharField(max_length=100)
+    semester = models.IntegerField()
+
+    class Meta:
+        db_table = 'course_registration'
+
+    def __str__(self):
+        return self.student_name
+
+```
+
+admin.py
+```
+from django.contrib import admin
+from .models import CourseRegistration
+
+admin.site.register(CourseRegistration)
+
 
 
 ## OUTPUT
+<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/35186880-d366-409a-a52d-b2161fa0cb3f" />
+<img width="1912" height="862" alt="image" src="https://github.com/user-attachments/assets/49cc179a-0dbd-4c3a-b1d5-f7d64339ae4e" />
+<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/ea74fd33-996b-4e5d-a081-f38e287c7156" />
 
 
 
